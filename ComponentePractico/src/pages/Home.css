@@ -1,0 +1,46 @@
+.h1{
+    display: flex;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin: 0;
+    width: 30rem;
+}
+.p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.50rem;
+    padding: 5px;
+}
+.card-home{
+    display: flex;
+    width: 98%;
+    align-items: center;
+    justify-content: center;
+    gap: 8rem;
+    padding: 20px;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+.card{
+    flex: 1 1 0px;
+    border: 4px solid gray;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 400px;
+    min-height: 500px;
+    background-color: #e4dfde;
+    row-gap: 30px;
+    border-radius: 30px;
+}
+.img{
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 4px solid rgb(17, 133, 183);
+    max-width: 400px;
+    min-height: 200px;
+    border-radius: 30px;
+}

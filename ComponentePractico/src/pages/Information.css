@@ -1,0 +1,58 @@
+
+.titulo{
+    font-size: 1.5rem;
+}
+.information{
+    display: block;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    gap: 60px;
+}
+.listas{
+    display: flex;
+    width: 100%;
+    padding: 2rem;
+    gap: 30px;
+}
+.card-information{
+    border: 4px solid gray;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 400px;
+    max-width: 300px;
+    min-height: 375px;
+    background-color: #e4f4f6;
+    border-radius: 30px;
+}
+.card-information1{
+    border: 4px solid gray;
+    width: 900px;
+    max-width: 900px;
+    min-height: 375px;
+    background-color: #e4f4f6;
+    border-radius: 30px;
+}
+
+.tarjeta-contador{
+    /*border: 2px solid red;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+}
+.contador{
+    /*border: 2px solid blue;*/
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px ;
+}
+.numero{
+    padding: 3rem;
+}
+button{
+    padding: 5px;
+    background-color: rgb(191, 198, 198);
+    border-radius: 15px;
+}
